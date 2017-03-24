@@ -12,7 +12,7 @@ downloads:
     intro: >
         Lade den Node.js-Quellcode oder ein bestehendes Installationsprogramm für deine Plattform herunter und beginne gleich mit der Entwicklung.
     currentVersion: Aktuellste LTS-Version
-    buildDisclaimer: "Hinweis: Um den von den Quelldateien (tarball) zu bauen, wird Python 2.6 oder 2.7 benötigt."
+    buildInstructions: Building Node.js from source on supported platforms
 additional:
     headline: Weitere Plattformen
     intro: >
