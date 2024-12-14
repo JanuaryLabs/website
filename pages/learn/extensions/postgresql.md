@@ -5,9 +5,33 @@ layout: learn
 
 ## PostgreSQL Extension
 
-PostgreSQL extension is a database extension that allows you to interact with a PostgreSQL database.
+PostgreSQL extension is a database extension that allows you to interact with a Postgres database.
 
 ### Setup
+
+Update `january.config.js` file to include the following:
+
+```ts
+import { sqlite } from '@january/extensions/sqlite';
+
+export default defineConfig({
+  extensions: [
+    // ... other extensions
+    sqlite(),
+  ],
+});
+```
+
+#### Environment Variables
+
+This extensions accepts the following environment variables:
+
+```txt
+CONNECTION_STRING=The connection string to the PostgreSQL database.
+ORM_MIGRATIONS_RUN=Whether to run migrations or not. Default is false.
+ORM_LOGGING=Whether to log queries or not. Default is false.
+ORM_SYNCHRONIZE=Whether to synchronize the database schema or not. Default is false.
+```
 
 #### Production
 
