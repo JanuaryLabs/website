@@ -29,7 +29,7 @@ jobs:
 
       - name: Install dependencies
         if: steps.cache.outputs.cache-hit != 'true'
-        run: npm install  --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: Provide Turborepo Arguments
         run: npm run build
